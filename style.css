@@ -1,0 +1,88 @@
+body{
+    font-family: cursive;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+.logo{
+    width: 100%;
+    max-width: 380px;
+    background-color: #D3AF37;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px;
+    padding: 30x;
+    border: 1px solid#D3AF37;
+    transition: transform 0.3s ease-in-out;
+}
+.logo:hover{
+    transform: translateY(-5px);
+}
+.logo p{
+    display: flex;
+    justify-content: center;
+}
+.titulo{
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(242, 239, 236);
+    margin-bottom: 25px;
+}
+.balanco{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(30, 64, 175, 0.4);
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.balanco .saldo p{
+    display: flex;
+    justify-content: center;
+}
+.saldo{
+    font-size: 15px;
+    opacity: 0.8;
+    margin-bottom: 5px;
+    
+}
+
+#mostrar-balanco{
+    font-size: 40px;
+    font-weight: 900;
+    transition: all 0.5s;
+}
+#transacao input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    box-shadow: 0.2s;
+}
+.botao{
+    padding: 12px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#botao-deposito:hover{
+    background-color: rgb(219, 189, 39);
+}
+#botao-sacar:hover{
+    background-color: rgb(198, 231, 17);
+}
+
+
